@@ -1,0 +1,290 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1060" width="1000" height="1060" font-family="DejaVu Sans, Arial, Helvetica, sans-serif">
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#000"/></marker>
+<marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#555753"/></marker>
+<marker id="p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#ad7fa8"/></marker>
+<style>.v { font-family: "DejaVu Serif", Georgia, "Times New Roman", serif; font-style: italic; }</style>
+</defs>
+<rect width="1000" height="1060" fill="#fff"/>
+<rect x="20" y="12" width="18" height="12" fill="#729fcf" stroke="#000"/>
+<text x="44" y="22" font-size="12" text-anchor="start" fill="#000">ResMLP</text>
+<rect x="107.8" y="12" width="18" height="12" fill="#8ae234" stroke="#000"/>
+<text x="131.8" y="22" font-size="12" text-anchor="start" fill="#000">ResBlock</text>
+<rect x="208.2" y="12" width="18" height="12" fill="#fce94f" stroke="#000"/>
+<text x="232.2" y="22" font-size="12" text-anchor="start" fill="#000">embedding / set encoder</text>
+<rect x="403.1" y="12" width="18" height="12" fill="#ad7fa8" stroke="#000" stroke-dasharray="4 3"/>
+<text x="427.1" y="22" font-size="12" text-anchor="start" fill="#000">AdaGN</text>
+<rect x="484.6" y="12" width="18" height="12" fill="#d3d7cf" stroke="#000"/>
+<text x="508.6" y="22" font-size="12" text-anchor="start" fill="#000">engine rule</text>
+<rect x="603.9" y="12" width="18" height="12" fill="#fcaf3e" stroke="#000"/>
+<text x="627.9" y="22" font-size="12" text-anchor="start" fill="#000">sampled</text>
+<text x="20" y="58" font-size="14" text-anchor="start" fill="#000"><tspan font-weight='bold'>(a)</tspan> one tick of the state model</text>
+<rect x="20" y="80" width="32" height="510" fill="#fff" stroke="#000"/>
+<text x="36" y="340" class="v" font-size="15" text-anchor="middle">s<tspan font-size="11" dy="4">t</tspan></text>
+<rect x="560" y="80" width="70" height="510" fill="#fff" stroke="#000"/>
+<text x="595" y="100" class="v" font-size="15" text-anchor="middle">ŝ<tspan font-size="11" dy="4">t+1</tspan></text>
+<path d="M52 98.0H196" fill="none" stroke="#000" marker-end="url(#a)"/>
+<text x="60" y="94.0" font-size="11" text-anchor="start" fill="#2e3436">pieces</text>
+<rect x="198" y="80" width="34" height="36" fill="#fce94f" stroke="#000"/>
+<text x="215" y="102.0" font-size="11" text-anchor="middle" fill="#000">emb</text>
+<path d="M232 98.0H242" fill="none" stroke="#000" marker-end="url(#a)"/>
+<rect x="244" y="80" width="180" height="36" fill="#729fcf" stroke="#000"/>
+<text x="334.0" y="96.0" font-size="13" text-anchor="middle" fill="#000">falling pieces</text>
+<text x="334.0" y="110.0" font-size="11" text-anchor="middle" fill="#2e3436">ResMLP 256·2</text>
+<path d="M424 92H458" fill="none" stroke="#000"/>
+<text x="463" y="88" class="v" font-size="13" text-anchor="start">p</text>
+<path d="M464.5 78L467.5 74.5L470.5 78" fill="none" stroke="#000" stroke-width="0.9"/>
+<path d="M458 92V478" stroke="#000" fill="none"/>
+<rect x="150" y="141" width="32" height="20" fill="#fff" stroke="#000"/>
+<text x="166" y="156" class="v" font-size="13" text-anchor="middle">a<tspan font-size="11" dy="4">t</tspan></text>
+<path d="M182 151H196" fill="none" stroke="#000" marker-end="url(#a)"/>
+<path d="M52 169.0H196" fill="none" stroke="#000" marker-end="url(#a)"/>
+<text x="60" y="165.0" font-size="11" text-anchor="start" fill="#2e3436">kid, cells, coll</text>
+<rect x="198" y="138" width="34" height="46" fill="#fce94f" stroke="#000"/>
+<text x="215" y="165.0" font-size="11" text-anchor="middle" fill="#000">emb</text>
+<path d="M232 161.0H242" fill="none" stroke="#000" marker-end="url(#a)"/>
+<rect x="244" y="138" width="180" height="46" fill="#729fcf" stroke="#000"/>
+<text x="334.0" y="159.0" font-size="13" text-anchor="middle" fill="#000">kid</text>
+<text x="334.0" y="173.0" font-size="11" text-anchor="middle" fill="#2e3436">ResMLP 512·3</text>
+<circle cx="458" cy="176" r="2.5" fill="#000"/>
+<path d="M458 176H426" fill="none" stroke="#000" marker-end="url(#a)"/>
+<path d="M424 148H482" fill="none" stroke="#000"/>
+<text x="487" y="144" class="v" font-size="13" text-anchor="start">k</text>
+<path d="M488.5 134L491.5 130.5L494.5 134" fill="none" stroke="#000" stroke-width="0.9"/>
+<path d="M482 148V418" stroke="#000" fill="none"/>
+<path d="M52 219.0H242" fill="none" stroke="#000" marker-end="url(#a)"/>
+<text x="60" y="215.0" font-size="11" text-anchor="start" fill="#2e3436">coll</text>
+<rect x="244" y="204" width="180" height="30" fill="#d3d7cf" stroke="#000"/>
+<text x="334.0" y="223.2" font-size="12" text-anchor="middle" fill="#000">collision memory</text>
+<circle cx="482" cy="226" r="2.5" fill="#000"/>
+<path d="M482 226H426" fill="none" stroke="#000" marker-end="url(#a)"/>
+<path d="M424 212H558" fill="none" stroke="#000" marker-end="url(#a)"/>
+<text x="566" y="216" font-size="11" text-anchor="start" fill="#000">coll</text>
+<path d="M52 273.0H196" fill="none" stroke="#000" marker-end="url(#a)"/>
+<text x="60" y="269.0" font-size="11" text-anchor="start" fill="#2e3436">guard, cells</text>
+<rect x="198" y="254" width="34" height="38" fill="#fce94f" stroke="#000"/>
+<text x="215" y="277.0" font-size="11" text-anchor="middle" fill="#000">emb</text>
+<path d="M232 273.0H242" fill="none" stroke="#000" marker-end="url(#a)"/>
+<rect x="244" y="254" width="180" height="38" fill="#729fcf" stroke="#000"/>
+<text x="334.0" y="271.0" font-size="13" text-anchor="middle" fill="#000">guard π</text>
+<text x="334.0" y="285.0" font-size="11" text-anchor="middle" fill="#2e3436">ResMLP 256·2</text>
+<circle cx="482" cy="282" r="2.5" fill="#000"/>
+<path d="M482 282H426" fill="none" stroke="#000" marker-end="url(#a)"/>
+<path d="M334 292V303" fill="none" stroke="#000" marker-end="url(#a)"/>
+<circle cx="334" cy="313" r="9" fill="#fcaf3e" stroke="#000"/>
+<text x="334" y="317" font-size="13" text-anchor="middle" fill="#000">~</text>
+<path d="M334 322V334" fill="none" stroke="#000" marker-end="url(#a)"/>
+<text x="344" y="333" class="v" font-size="13" text-anchor="start">c</text>
+<path d="M52 356.0H196" fill="none" stroke="#000" marker-end="url(#a)"/>
+<text x="60" y="352.0" font-size="11" text-anchor="start" fill="#2e3436">guard, cells</text>
+<rect x="198" y="336" width="34" height="40" fill="#fce94f" stroke="#000"/>
+<text x="215" y="360.0" font-size="11" text-anchor="middle" fill="#000">emb</text>
+<path d="M232 356.0H242" fill="none" stroke="#000" marker-end="url(#a)"/>
+<rect x="244" y="336" width="180" height="40" fill="#729fcf" stroke="#000"/>
+<text x="334.0" y="354.0" font-size="13" text-anchor="middle" fill="#000">guard</text>
+<text x="334.0" y="368.0" font-size="11" text-anchor="middle" fill="#2e3436">ResMLP 512·3</text>
+<circle cx="482" cy="368" r="2.5" fill="#000"/>
+<path d="M482 368H426" fill="none" stroke="#000" marker-end="url(#a)"/>
+<path d="M424 346H506" fill="none" stroke="#000"/>
+<text x="511" y="342" class="v" font-size="13" text-anchor="start">ĝ</text>
+<path d="M506 346V418" stroke="#000" fill="none"/>
+<path d="M52 413.0H242" fill="none" stroke="#000" marker-end="url(#a)"/>
+<text x="60" y="409.0" font-size="11" text-anchor="start" fill="#2e3436">hit points</text>
+<rect x="244" y="398" width="180" height="30" fill="#d3d7cf" stroke="#000"/>
+<text x="334.0" y="417.2" font-size="12" text-anchor="middle" fill="#000">sword resolution</text>
+<circle cx="482" cy="418" r="2.5" fill="#000"/>
+<circle cx="506" cy="418" r="2.5" fill="#000"/>
+<path d="M506 418H426" fill="none" stroke="#000" marker-end="url(#a)"/>
+<path d="M424 406H558" fill="none" stroke="#000" marker-end="url(#a)"/>
+<circle cx="530" cy="406" r="2.5" fill="#000"/>
+<text x="566" y="410" font-size="11" text-anchor="start" fill="#000">kid, guard</text>
+<path d="M530 406V536" stroke="#000" fill="none"/>
+<path d="M52 470.0H196" fill="none" stroke="#000" marker-end="url(#a)"/>
+<text x="60" y="466.0" font-size="11" text-anchor="start" fill="#2e3436">tiles, plates</text>
+<rect x="198" y="448" width="34" height="44" fill="#fce94f" stroke="#000"/>
+<text x="215" y="468.0" font-size="11" text-anchor="middle" fill="#000">emb</text>
+<text x="215" y="482.0" font-size="11" text-anchor="middle" fill="#000">+ Σ</text>
+<path d="M232 470.0H242" fill="none" stroke="#000" marker-end="url(#a)"/>
+<rect x="244" y="448" width="180" height="44" fill="#729fcf" stroke="#000"/>
+<text x="334.0" y="468.0" font-size="13" text-anchor="middle" fill="#000">tile kinds ×6</text>
+<text x="334.0" y="482.0" font-size="11" text-anchor="middle" fill="#2e3436">ResMLP 256·2</text>
+<circle cx="458" cy="478" r="2.5" fill="#000"/>
+<circle cx="530" cy="478" r="2.5" fill="#000"/>
+<path d="M530 478H426" fill="none" stroke="#000" marker-end="url(#a)"/>
+<path d="M424 458H558" fill="none" stroke="#000" marker-end="url(#a)"/>
+<text x="566" y="462" font-size="11" text-anchor="start" fill="#000">tiles, pieces</text>
+<path d="M52 527.0H242" fill="none" stroke="#000" marker-end="url(#a)"/>
+<text x="60" y="523.0" font-size="11" text-anchor="start" fill="#2e3436">room, guard slots</text>
+<rect x="244" y="512" width="180" height="30" fill="#d3d7cf" stroke="#000"/>
+<text x="334.0" y="531.2" font-size="12" text-anchor="middle" fill="#000">room change</text>
+<circle cx="530" cy="536" r="2.5" fill="#000"/>
+<path d="M530 536H426" fill="none" stroke="#000" marker-end="url(#a)"/>
+<path d="M424 520H558" fill="none" stroke="#000" marker-end="url(#a)"/>
+<text x="566" y="524" font-size="11" text-anchor="start" fill="#000">room, guard</text>
+<path d="M52 575.0H242" fill="none" stroke="#000" marker-end="url(#a)"/>
+<text x="60" y="571.0" font-size="11" text-anchor="start" fill="#2e3436">torches</text>
+<rect x="244" y="560" width="180" height="30" fill="#d3d7cf" stroke="#000"/>
+<text x="334.0" y="579.2" font-size="12" text-anchor="middle" fill="#000">torch table</text>
+<circle cx="410" cy="575" r="9" fill="#fcaf3e" stroke="#000"/>
+<text x="410" y="579" font-size="13" text-anchor="middle" fill="#000">~</text>
+<path d="M424 575H558" fill="none" stroke="#000" marker-end="url(#a)"/>
+<text x="566" y="579" font-size="11" text-anchor="start" fill="#000">torches</text>
+<path d="M595 590V608H36V592" fill="none" stroke="#000" marker-end="url(#a)"/>
+<text x="300" y="604" font-size="11" text-anchor="middle" fill="#2e3436">next tick</text>
+<text x="670" y="58" font-size="14" text-anchor="start" fill="#000"><tspan font-weight='bold'>(c)</tspan> blocks</text>
+<rect x="670" y="74" width="145" height="300" fill="#729fcf" stroke="#000"/>
+<text x="742" y="90" font-size="12" text-anchor="middle" fill="#000">ResMLP(d, B)</text>
+<rect x="692" y="100" width="100" height="18" fill="#fff" stroke="#000"/>
+<text x="742.0" y="112.85" font-size="11" text-anchor="middle" fill="#000">Linear</text>
+<rect x="684" y="128" width="116" height="168" fill="#fff" stroke="#000" stroke-dasharray="4 3"/>
+<text x="806" y="292" font-size="11" text-anchor="start" fill="#000">×B</text>
+<rect x="692" y="136" width="100" height="18" fill="#fff" stroke="#000"/>
+<text x="742.0" y="148.85" font-size="11" text-anchor="middle" fill="#000">LayerNorm</text>
+<rect x="692" y="162" width="100" height="18" fill="#fff" stroke="#000"/>
+<text x="742.0" y="174.85" font-size="11" text-anchor="middle" fill="#000">Linear</text>
+<path d="M742.0 154V161" fill="none" stroke="#000" marker-end="url(#a)"/>
+<rect x="692" y="188" width="100" height="18" fill="#fff" stroke="#000"/>
+<text x="742.0" y="200.85" font-size="11" text-anchor="middle" fill="#000">SiLU</text>
+<path d="M742.0 180V187" fill="none" stroke="#000" marker-end="url(#a)"/>
+<rect x="692" y="214" width="100" height="18" fill="#fff" stroke="#000"/>
+<text x="742.0" y="226.85" font-size="11" text-anchor="middle" fill="#000">Dropout</text>
+<path d="M742.0 206V213" fill="none" stroke="#000" marker-end="url(#a)"/>
+<rect x="692" y="240" width="100" height="18" fill="#fff" stroke="#000"/>
+<text x="742.0" y="252.85" font-size="11" text-anchor="middle" fill="#000">Linear</text>
+<path d="M742.0 232V239" fill="none" stroke="#000" marker-end="url(#a)"/>
+<path d="M742 118V135" fill="none" stroke="#000" marker-end="url(#a)"/>
+<path d="M742 254V259" fill="none" stroke="#000" marker-end="url(#a)"/>
+<circle cx="742" cy="267" r="7" fill="#fff" stroke="#000"/>
+<path d="M738 267H746M742 263V271" stroke="#000"/>
+<path d="M742 122H688V267H733" fill="none" stroke="#000" marker-end="url(#a)"/>
+<rect x="692" y="300" width="100" height="18" fill="#fff" stroke="#000"/>
+<text x="742.0" y="312.85" font-size="11" text-anchor="middle" fill="#000">LayerNorm</text>
+<rect x="692" y="326" width="100" height="18" fill="#fff" stroke="#000"/>
+<text x="742.0" y="338.85" font-size="11" text-anchor="middle" fill="#000">SiLU</text>
+<path d="M742.0 318V325" fill="none" stroke="#000" marker-end="url(#a)"/>
+<path d="M742 274V299" fill="none" stroke="#000" marker-end="url(#a)"/>
+<path d="M742 344V362" fill="none" stroke="#000" marker-end="url(#a)"/>
+<rect x="835" y="74" width="145" height="300" fill="#8ae234" stroke="#000"/>
+<text x="907" y="90" font-size="12" text-anchor="middle" fill="#000">ResBlock(h, e)</text>
+<rect x="857" y="100" width="100" height="18" fill="#ad7fa8" stroke="#000" stroke-dasharray="4 3"/>
+<text x="907.0" y="112.85" font-size="11" text-anchor="middle" fill="#000">AdaGN</text>
+<rect x="857" y="126" width="100" height="18" fill="#fff" stroke="#000"/>
+<text x="907.0" y="138.85" font-size="11" text-anchor="middle" fill="#000">SiLU</text>
+<path d="M907.0 118V125" fill="none" stroke="#000" marker-end="url(#a)"/>
+<rect x="857" y="152" width="100" height="18" fill="#fff" stroke="#000"/>
+<text x="907.0" y="164.85" font-size="11" text-anchor="middle" fill="#000">conv 3×3</text>
+<path d="M907.0 144V151" fill="none" stroke="#000" marker-end="url(#a)"/>
+<rect x="857" y="178" width="100" height="18" fill="#ad7fa8" stroke="#000" stroke-dasharray="4 3"/>
+<text x="907.0" y="190.85" font-size="11" text-anchor="middle" fill="#000">AdaGN</text>
+<path d="M907.0 170V177" fill="none" stroke="#000" marker-end="url(#a)"/>
+<rect x="857" y="204" width="100" height="18" fill="#fff" stroke="#000"/>
+<text x="907.0" y="216.85" font-size="11" text-anchor="middle" fill="#000">SiLU</text>
+<path d="M907.0 196V203" fill="none" stroke="#000" marker-end="url(#a)"/>
+<rect x="857" y="230" width="100" height="18" fill="#fff" stroke="#000"/>
+<text x="907.0" y="242.85" font-size="11" text-anchor="middle" fill="#000">conv 3×3</text>
+<path d="M907.0 222V229" fill="none" stroke="#000" marker-end="url(#a)"/>
+<path d="M907 252V281" fill="none" stroke="#000" marker-end="url(#a)"/>
+<circle cx="907" cy="289" r="7" fill="#fff" stroke="#000"/>
+<path d="M903 289H911M907 285V293" stroke="#000"/>
+<path d="M907 296V362" fill="none" stroke="#000" marker-end="url(#a)"/>
+<path d="M907 96H970V289H916" fill="none" stroke="#555753" stroke-dasharray="5 4" marker-end="url(#g)"/>
+<text x="974" y="320" font-size="10" text-anchor="end" fill="#2e3436">1×1 conv</text>
+<text x="974" y="332" font-size="10" text-anchor="end" fill="#2e3436">if needed</text>
+<text x="841" y="113" class="v" font-size="13" text-anchor="start">e</text>
+<path d="M849 109H856" fill="none" stroke="#ad7fa8" stroke-dasharray="2 2" marker-end="url(#p)"/>
+<text x="841" y="191" class="v" font-size="13" text-anchor="start">e</text>
+<path d="M849 187H856" fill="none" stroke="#ad7fa8" stroke-dasharray="2 2" marker-end="url(#p)"/>
+<rect x="670" y="390" width="310" height="44" fill="#ad7fa8" stroke="#000" stroke-dasharray="4 3"/>
+<text x="825" y="408" font-size="12" text-anchor="middle">AdaGN(<tspan class="v">h, e</tspan>) = GroupNorm(<tspan class="v">h</tspan>) · (1 + <tspan class="v">γ</tspan>) + <tspan class="v">β</tspan></text>
+<text x="825" y="425" font-size="12" text-anchor="middle">[<tspan class="v">γ, β</tspan>] = Linear(<tspan class="v">e</tspan>), zero-init</text>
+<rect x="670" y="450" width="310" height="46" fill="#fce94f" stroke="#000"/>
+<text x="686" y="477" font-size="12" text-anchor="start" fill="#000">emb</text>
+<text x="722" y="477" font-size="11" text-anchor="start" fill="#000">one embedding per field, concatenated</text>
+<rect x="670" y="506" width="310" height="84" fill="#fce94f" stroke="#000"/>
+<text x="686" y="524" font-size="12" text-anchor="start" fill="#000">Σ  SetEnc</text>
+<rect x="682" y="538" width="54" height="20" fill="#fff" stroke="#000"/>
+<text x="709.0" y="551.85" font-size="11" text-anchor="middle" fill="#000">emb</text>
+<path d="M736 548H746" fill="none" stroke="#000" marker-end="url(#a)"/>
+<rect x="748" y="538" width="132" height="20" fill="#fff" stroke="#000"/>
+<text x="814.0" y="551.5" font-size="10" text-anchor="middle" fill="#000">Linear·SiLU·Linear·SiLU</text>
+<path d="M880 548H890" fill="none" stroke="#000" marker-end="url(#a)"/>
+<rect x="892" y="538" width="76" height="20" fill="#fff" stroke="#000"/>
+<text x="930.0" y="551.85" font-size="11" text-anchor="middle" fill="#000">Σ present</text>
+<text x="825" y="578" font-size="11" text-anchor="middle" fill="#2e3436">over the pieces and plates around a tile</text>
+<text x="20" y="650" font-size="14" text-anchor="start" fill="#000"><tspan font-weight='bold'>(b)</tspan> renderer</text>
+<rect x="20" y="700" width="50" height="60" fill="#fff" stroke="#000"/>
+<text x="45" y="735" class="v" font-size="15" text-anchor="middle">ŝ<tspan font-size="11" dy="4">t+1</tspan></text>
+<path d="M70 730H98" fill="none" stroke="#000" marker-end="url(#a)"/>
+<rect x="100" y="710" width="90" height="40" fill="#d3d7cf" stroke="#000"/>
+<text x="145.0" y="734.2" font-size="12" text-anchor="middle" fill="#000">rasterize</text>
+<path d="M190 730H208" fill="none" stroke="#000" marker-end="url(#a)"/>
+<rect x="210" y="690" width="76" height="80" fill="#fff" stroke="#000"/>
+<text x="248.0" y="733.85" font-size="11" text-anchor="middle" fill="#000">tiles + blobs</text>
+<text x="248" y="760" font-size="10" text-anchor="middle" fill="#2e3436">70×200×320</text>
+<path d="M286 740H328" fill="none" stroke="#000" marker-end="url(#a)"/>
+<text x="307" y="732" font-size="10" text-anchor="middle" fill="#2e3436">unshuffle</text>
+<rect x="330" y="660" width="22" height="160" fill="#8ae234" stroke="#000"/>
+<text x="341" y="644" font-size="10" text-anchor="middle" fill="#2e3436">64</text>
+<text x="341" y="656" font-size="10" text-anchor="middle" fill="#2e3436">100×160</text>
+<rect x="390" y="770" width="22" height="90" fill="#8ae234" stroke="#000"/>
+<text x="401" y="754" font-size="10" text-anchor="middle" fill="#2e3436">128</text>
+<text x="401" y="766" font-size="10" text-anchor="middle" fill="#2e3436">50×80</text>
+<rect x="450" y="845" width="22" height="50" fill="#8ae234" stroke="#000"/>
+<text x="461" y="829" font-size="10" text-anchor="middle" fill="#2e3436">256</text>
+<text x="461" y="841" font-size="10" text-anchor="middle" fill="#2e3436">25×40</text>
+<rect x="510" y="896" width="22" height="28" fill="#8ae234" stroke="#000"/>
+<text x="521" y="880" font-size="10" text-anchor="middle" fill="#2e3436">256</text>
+<text x="521" y="892" font-size="10" text-anchor="middle" fill="#2e3436">13×20</text>
+<rect x="570" y="930" width="22" height="28" fill="#8ae234" stroke="#000"/>
+<text x="581" y="926" font-size="10" text-anchor="middle" fill="#2e3436">256</text>
+<rect x="630" y="896" width="22" height="28" fill="#8ae234" stroke="#000"/>
+<rect x="690" y="845" width="22" height="50" fill="#8ae234" stroke="#000"/>
+<rect x="750" y="770" width="22" height="90" fill="#8ae234" stroke="#000"/>
+<rect x="810" y="660" width="22" height="160" fill="#8ae234" stroke="#000"/>
+<path d="M352 740.0L388 815.0" fill="none" stroke="#000" marker-end="url(#a)"/>
+<path d="M412 815.0L448 870.0" fill="none" stroke="#000" marker-end="url(#a)"/>
+<path d="M472 870.0L508 910.0" fill="none" stroke="#000" marker-end="url(#a)"/>
+<path d="M532 910.0L568 944.0" fill="none" stroke="#000" marker-end="url(#a)"/>
+<path d="M592 944.0L628 910.0" fill="none" stroke="#000" marker-end="url(#a)"/>
+<path d="M652 910.0L688 870.0" fill="none" stroke="#000" marker-end="url(#a)"/>
+<path d="M712 870.0L748 815.0" fill="none" stroke="#000" marker-end="url(#a)"/>
+<path d="M772 815.0L808 740.0" fill="none" stroke="#000" marker-end="url(#a)"/>
+<path d="M352 672H808" fill="none" stroke="#555753" stroke-dasharray="5 4" marker-end="url(#g)"/>
+<path d="M412 782H748" fill="none" stroke="#555753" stroke-dasharray="5 4" marker-end="url(#g)"/>
+<path d="M472 857H688" fill="none" stroke="#555753" stroke-dasharray="5 4" marker-end="url(#g)"/>
+<path d="M532 908H628" fill="none" stroke="#555753" stroke-dasharray="5 4" marker-end="url(#g)"/>
+<text x="570" y="668" font-size="10" text-anchor="middle" fill="#2e3436">skip (concat)</text>
+<path d="M832 740H868" fill="none" stroke="#000" marker-end="url(#a)"/>
+<text x="850" y="732" font-size="10" text-anchor="middle" fill="#2e3436">shuffle</text>
+<rect x="870" y="700" width="80" height="80" fill="#fff" stroke="#000"/>
+<text x="910.0" y="744.2" font-size="12" text-anchor="middle" fill="#000">frame</text>
+<text x="910" y="770" font-size="10" text-anchor="middle" fill="#2e3436">3×200×320</text>
+<path d="M45 760V1012H98" fill="none" stroke="#000" marker-end="url(#a)"/>
+<rect x="100" y="952" width="100" height="20" fill="#fce94f" stroke="#000"/>
+<text x="150.0" y="965.85" font-size="11" text-anchor="middle" fill="#000">emb · kid</text>
+<rect x="100" y="980" width="100" height="20" fill="#fce94f" stroke="#000"/>
+<text x="150.0" y="993.85" font-size="11" text-anchor="middle" fill="#000">emb · 22 slots</text>
+<rect x="100" y="1008" width="100" height="20" fill="#fce94f" stroke="#000"/>
+<text x="150.0" y="1021.85" font-size="11" text-anchor="middle" fill="#000">emb · guard</text>
+<path d="M45 960H98" fill="none" stroke="#000" marker-end="url(#a)"/>
+<path d="M45 988H98" fill="none" stroke="#000" marker-end="url(#a)"/>
+<circle cx="45" cy="960" r="2.5" fill="#000"/>
+<circle cx="45" cy="988" r="2.5" fill="#000"/>
+<path d="M200 960L228 988" fill="none" stroke="#000"/>
+<path d="M200 988L228 988" fill="none" stroke="#000" marker-end="url(#a)"/>
+<path d="M200 1016L228 988" fill="none" stroke="#000"/>
+<rect x="230" y="974" width="50" height="28" fill="#fff" stroke="#000"/>
+<text x="255.0" y="991.85" font-size="11" text-anchor="middle" fill="#000">MLP</text>
+<text x="292" y="984" class="v" font-size="14" text-anchor="start">e</text>
+<path d="M280 988H821" stroke="#ad7fa8" stroke-dasharray="2 2" fill="none"/>
+<path d="M341 988V822" fill="none" stroke="#ad7fa8" stroke-dasharray="2 2" marker-end="url(#p)"/>
+<path d="M401 988V862" fill="none" stroke="#ad7fa8" stroke-dasharray="2 2" marker-end="url(#p)"/>
+<path d="M461 988V897" fill="none" stroke="#ad7fa8" stroke-dasharray="2 2" marker-end="url(#p)"/>
+<path d="M521 988V926" fill="none" stroke="#ad7fa8" stroke-dasharray="2 2" marker-end="url(#p)"/>
+<path d="M581 988V960" fill="none" stroke="#ad7fa8" stroke-dasharray="2 2" marker-end="url(#p)"/>
+<path d="M641 988V926" fill="none" stroke="#ad7fa8" stroke-dasharray="2 2" marker-end="url(#p)"/>
+<path d="M701 988V897" fill="none" stroke="#ad7fa8" stroke-dasharray="2 2" marker-end="url(#p)"/>
+<path d="M761 988V862" fill="none" stroke="#ad7fa8" stroke-dasharray="2 2" marker-end="url(#p)"/>
+<path d="M821 988V822" fill="none" stroke="#ad7fa8" stroke-dasharray="2 2" marker-end="url(#p)"/>
+<text x="570" y="1008" font-size="11" text-anchor="middle" fill="#2e3436">AdaGN in every ResBlock</text>
+</svg>
